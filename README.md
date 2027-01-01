@@ -1,13 +1,14 @@
-<div align="center">
+# Syed Belal
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=26&pause=1000&color=2EE6A6&center=true&vCenter=true&width=600&lines=Hi+I'm+Syed+Belal;AI+Engineer+%E2%80%94+building+intelligent+apps;Blockchain+Dev+%E2%80%94+shipping+on-chain;Full-Stack+%7C+LLMs+%2F+Smart+Contracts" alt="typing-svg" />
+**Founder & CEO at Xenara AI** — building BOS ([@runonbos](https://x.com/runonbos)) and open-source tools for coding agents.
 
-<br/>
+## Featured Open Source
 
-<img src="https://skillicons.dev/icons?i=js,ts,react,nodejs,python,nestjs,nextjs,swift,solidity,git,github,vscode&theme=dark" />
+| Project | Install | Description |
+| --- | --- | --- |
+| [`memory-bridge`](https://github.com/SyedMuhammedBilal/memory-bridge) | `npx @syedbielal/membridge` | Sync and lint AI coding agent instructions & memory across Claude Code, Cursor, Codex, Windsurf, Cline, and more. |
+| [`ios-sim-verify`](https://github.com/SyedMuhammedBilal/ios-sim-verify) | `npx @syedbielal/ios-sim-verify` | Zero-dependency iOS Simulator verification CLI and installable agent skill (`npx skills add SyedMuhammedBilal/ios-sim-verify`). |
 
-</div>
+## Links
 
-<br/>
-
-![My 3D contribution graph](./profile-3d-contrib/profile-night-green.svg)
+[X](https://x.com/SyedBielal) · [npm](https://www.npmjs.com/~syedbielal) · [GitHub](https://github.com/SyedMuhammedBilal)
