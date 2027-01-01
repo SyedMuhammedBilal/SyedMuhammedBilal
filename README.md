@@ -1,4 +1,4 @@
-# Syed Belal
+# Syed Belal ▲
 
 **Founder & CEO at Xenara AI** — building BOS ([@runonbos](https://x.com/runonbos)) and open-source tools for coding agents.
 
